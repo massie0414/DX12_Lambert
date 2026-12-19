@@ -1,0 +1,10 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+x64/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ipch
